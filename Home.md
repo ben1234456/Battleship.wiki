@@ -10,12 +10,32 @@ Note who is in your team and the title of the game.
 
 4. **User Interface** (IVAN)
 * Intro Screen/ Splash Screen 
+
 The intro screen/ splash screen is the screen shown when you run the Battleship Program. This screen shows the name of the game. When this screen is shown, the "backgroundMusic.mp3" will be played at the background. In order to move forward from this screen, the player is required to press 'spacebar' to proceed to the main menu.
-* 
+* Main Menu
+
+The main menu screen is the screen after intro screen/ splash screen. This screen has 5 buttons, "Play Game", "Option", "High Score", "Credit" and "Quit". For the main menu, "backgroundMusic.mp3" will be played at the background.
+* Option Screen
+
+For the option screen, the player will be able to turn the music on or off. For the option screen, "backgroundMusic.mp3" will be played at the background.
+* High Score Screen
+
+The high score screen is the place where the player can view their high score. From the high score screen, the player is able to press the "Hall of Fame" button to see the high score of players from around the world. For the high score screen, "backgroundMusic.mp3" will be played at the background.
+* Credit Screen
+
+The credit screen is the screen where the player is able to see the names of the developers and contributors. For the credit screen, "backgroundMusic.mp3" will be played at the background.
+* Quit Screen
+
+When the player pressed the quit button, a pop-up screen will appear. The pop-up screen will ask the player whether they wanted to quit the game. Two buttons will be available for the player, "Confirm" button and "Cancel" button. For the quit pop-up screen, "backgroundMusic.mp3" will be played at the background.
 
 For any of the screens you have noted, describe the details. Be particular about the
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
+
+5. **Gameplay** (BEN)
+Describe the mechanics or rules of the game. For example, what is the result of a
+player move, what is a legal move, and so on. Think about what events occur
+during game play, and what would be needed (such as rules, images or sounds).
 
 5. **Gameplay** (BEN)
 Describe the mechanics or rules of the game. For example, what is the result of a
