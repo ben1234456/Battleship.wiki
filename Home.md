@@ -8,9 +8,9 @@ Title: Battleship
 
 Team Member:
 
-Ben Jong Sii Lung
+* Ben Jong Sii Lung
 
-Philip Tiong Kwong Wei
+* Philip Tiong Kwong Wei
 
 2. **Overview of the gameplay.** 
 
