@@ -1,13 +1,9 @@
 1. **Team and Title Details** (PHILIP)
 Note who is in your team and the title of the game.
 
-2. **Overview of the gameplay.** (BEN)
-A very short description of the story (a few sentences), target platform, visual style
-and audio style.
+2. **Overview of the gameplay.** 
 
-  Battleship is a strategy two-players game. Each player has a  10x10 grid and has 5 different sizes of boats which are **Carrier** with size of **5**, **Battleship** with size of **4**, **Destroyer** and **Submarine** with size of **3** and **Patrol Boat** with size of **2**. The player can place their boat in the grid either horizontally and vertically as long as it fits the grids. The objective of the game is to destroy all the enemy boats. This game is based on turns, Player 1 will start to "attack" the board, the player has to choose a grid of the enemy board and the system will tell the player whether it hit the enemy boat or not, then it's the turn for Player 2 to attack, this process will repeat until a player destroyed all enemy boats.
-
-  The target platform of Battleship is PC. It's a 2D game and the audio will based on the battle or war style.
+  Battleship is a strategy two-players game. Each player has a  10x10 grid and has 5 different sizes of boats. The player can only attack 1 grid in each turn. The objective of the game is to destroy all the enemy boats. The target platform of Battleship is PC. It's a 2D game and the audio will be based on the battle or war style.
 
 3. **Game screens and flow.** (PHILIP)
 Show the basic screens of the game and how a player can get between each. (See
@@ -27,6 +23,8 @@ played.
 Describe the mechanics or rules of the game. For example, what is the result of a
 player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
+
+The player that sinks all the enemy boats wins. Each player has 5 different boats which are **Carrier** with size of **5**, **Battleship** with size of **4**, **Destroyer** and **Submarine** with size of **3** and **Patrol Boat** with size of **2**. The player can place their boat in the grid either horizontally and vertically as long as it fits the grids. This game is based on turns, Player 1 will start to "attack" the board, the player has to choose a grid of the enemy board and the system will tell the player whether it hit the enemy boat or not, then it's the turn for Player 2 to attack, this process will repeat until a player destroyed all enemy boats.
 
 6. **Assets:** (IVAN)
 The assets in this game can be divided into images and sounds.
