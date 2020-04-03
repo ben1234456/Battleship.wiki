@@ -11,6 +11,8 @@ the Notes at the end of this document.) For example, show the intro/splash scree
 main menu, options, in-game, high-score, closing credits, etc.
 
 4. **User Interface** (IVAN)
+* Intro Screen/ Splash Screen
+
 For any of the screens you have noted, describe the details. Be particular about the
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
@@ -21,7 +23,7 @@ player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
 
 6. **Assets:** (IVAN)
-The assets in this game can be divided into images and sounds.\n
+The assets in this game can be divided into images and sounds.
 For the images part:
 * sonarBackground.img
 * targetX.img
