@@ -8,9 +8,7 @@ Note who is in your team and the title of the game.
   Battleship is a strategy two-players game. Each player has a  10x10 grid and has 5 different sizes of boats. The player can only attack 1 grid in each turn. The objective of the game is to destroy all the enemy boats. The target platform of Battleship is PC. It's a 2D game and the audio will be based on the battle or war style.
 
 3. **Game screens and flow.** (PHILIP)
-![](https://drive.google.com/uc?export=view&id=1KRA8-YZIR_HROtSIbOLoVN_Sj-qRbU_8)
-
-Above are the game screens flows which shows how will the game be presented and what event will triggered which interaction with the player.
+![](https://drive.google.com/uc?export=view&id=1KRA8-YZIR_HROtSIbOLoVN_Sj-qRbU_8)Above are the game screens flows which shows how will the game be presented and what event will triggered which interaction with the player.
 
 4. **User Interface** (IVAN)
 * Intro Screen/ Splash Screen 
