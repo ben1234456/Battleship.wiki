@@ -15,7 +15,7 @@ the Notes at the end of this document.) For example, show the intro/splash scree
 main menu, options, in-game, high-score, closing credits, etc.
 
 4. **User Interface** (IVAN)
-* Intro Screen/ Splash Screen
+* Intro Screen/ Splash Screen 
 The intro screen/ splash screen is the screen shown when you run the Battleship Program. This screen shows the name of the game. When this screen is shown, the "backgroundMusic.mp3" will be played at the background. In order to move forward from this screen, the player is required to press 'spacebar' to proceed to the main menu.
 * 
 
