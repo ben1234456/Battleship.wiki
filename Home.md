@@ -2,6 +2,7 @@
 
 ![battleship](https://i.ytimg.com/vi/A0NUCiDBczE/hqdefault.jpg)
 
+
 1. **Team and Title Details** (PHILIP)
 
 Title: Battleship
@@ -12,13 +13,16 @@ Team Member:
 
 * Philip Tiong Kwong Wei
 
+
 2. **Overview of the gameplay.** 
 
   Battleship is a strategy two-players game. Each player has a  10x10 grid and has 5 different sizes of boats. The player can only attack 1 grid in each turn. The objective of the game is to destroy all the enemy boats. The target platform of Battleship is PC. It's a 2D game and the audio will be based on the battle or war style.
 
+
 3. **Game screens and flow.** (PHILIP)
 
 ![](https://drive.google.com/uc?export=view&id=1KRA8-YZIR_HROtSIbOLoVN_Sj-qRbU_8)Above are the game screens flows which shows how will the game be presented and what event will triggered which interaction with the player.
+
 
 4. **User Interface** (IVAN)
 * Intro Screen/ Splash Screen 
@@ -44,9 +48,11 @@ For any of the screens you have noted, describe the details. Be particular about
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
 
+
 5. **Gameplay** 
 
 The player that sinks all the enemy boats wins. The player can view its own board and the enemy's board. Each player has 5 different boats which are **Carrier** with size of **5**, **Battleship** with size of **4**, **Destroyer** and **Submarine** with size of **3** and **Patrol Boat** with size of **2**. The player can place their boat in the grid either horizontally and vertically as long as it fits the grids. The players take turns firing shots to attempt to hit the enemy's ships. If the player did not hit the enemy's ship, a water splash sound will be played and a white X mark will be marked on that grid. If the player hit the enemy's ship, a hit sound will be played and a red X mark will be marked on that grid. Once the player has destroyed all the enemy's ships, the player wins and gets a score, the lesser the turn to destroy all the enemy's ships, the higher the score. The player can enter its name after he won.
+
 
 6. **Assets:** (IVAN)
 The assets in this game can be divided into images and sounds.
