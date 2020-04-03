@@ -23,6 +23,8 @@ during game play, and what would be needed (such as rules, images or sounds).
 6. **Assets:** (IVAN)
 The assets in this game can be divided into images and sounds.
 For the images part:
+* sonarBackground.img
+* targetX.img
 a) sonarBackground.img
 b) targetX.img
 c) carrier.img
