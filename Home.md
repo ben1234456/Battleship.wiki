@@ -3,7 +3,7 @@
 ![battleship](https://i.ytimg.com/vi/A0NUCiDBczE/hqdefault.jpg)
 
 
-1. **Team and Title Details** (PHILIP)
+# 1. **Team and Title Details** (PHILIP)
 
 Title: Battleship
 
@@ -51,12 +51,6 @@ When the "Play Game" button is pressed, a pop-up will appear with 2 buttons, "Vs
 * Gameplay Screen
 
 The gameplay screen is the screen where the player plays the game. For the gameplay screen, "backgroundMusic.mp3" will be played at the background. In the gameplay screen, the player will be able to place 5 of their ships on the board. After placing the ships, the player will play the game. The player can guess the coordinates of the ships of the opponent. If the player missed the coordinates, "waterSplash.mp3" will be played, "whiteX.img" will display on the coordinates, the player's turn will end and the opponent will play. If the player successfully guessed the coordinates of the opponents ship, "hitShip.mp3" will be played, "redX.img" will display on the coordinates, the player will have an extra turn to guess the coordinates of the opponent's ship. When the ship is destroyed, "shiDestroyed.mp3" will be played. The game ends when all the ships of whichever sides are destroyed. When the player wins, the "victory.mp3" will play. If the player lost, the "lost.mp3" will play. After that, the player will proceed to the hall of fame screen to view the score.
-
-For any of the screens you have noted, describe the details. Be particular about the
-in-game interaction the player does. Note visual changes and sounds that would be
-played.
-
-
 
 5. **Gameplay** 
 
