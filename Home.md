@@ -21,7 +21,7 @@ player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
 
 6. **Assets:** (IVAN)
-The assets in this game can be divided into images and sounds.
+The assets in this game can be divided into images and sounds.\n
 For the images part:
 * sonarBackground.img
 * targetX.img
