@@ -36,15 +36,7 @@ For any of the screens you have noted, describe the details. Be particular about
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
 
-5. **Gameplay** (BEN)
-Describe the mechanics or rules of the game. For example, what is the result of a
-player move, what is a legal move, and so on. Think about what events occur
-during game play, and what would be needed (such as rules, images or sounds).
-
-5. **Gameplay** (BEN)
-Describe the mechanics or rules of the game. For example, what is the result of a
-player move, what is a legal move, and so on. Think about what events occur
-during game play, and what would be needed (such as rules, images or sounds).
+5. **Gameplay** 
 
 The player that sinks all the enemy boats wins. The player can view its own board and the enemy's board. Each player has 5 different boats which are **Carrier** with size of **5**, **Battleship** with size of **4**, **Destroyer** and **Submarine** with size of **3** and **Patrol Boat** with size of **2**. The player can place their boat in the grid either horizontally and vertically as long as it fits the grids. The players take turns firing shots to attempt to hit the enemy's ships. If the player did not hit the enemy's ship, a water splash sound will be played and a white X mark will be marked on that grid. If the player hit the enemy's ship, a hit sound will be played and a red X mark will be marked on that grid. Once the player has destroyed all the enemy's ships, the player wins and gets a score, the lesser the turn to destroy all the enemy's ships, the higher the score. The player can enter its name after he won.
 
