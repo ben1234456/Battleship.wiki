@@ -13,6 +13,8 @@ Team Member:
 
 * Philip Tiong Kwong Wei
 
+* Ivan Maximillian Ting Shi Heng
+
 
 2. **Overview of the gameplay.** 
 
@@ -65,7 +67,8 @@ The player that sinks all the enemy boats wins. The player can view its own boar
 The assets in this game can be divided into images and sounds.
 For the images part:
 * sonarBackground.img
-* targetX.img
+* whiteX.img
+* redX.img
 * carrier.img
 * battleship.img
 * destroyer.img
