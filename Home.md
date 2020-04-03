@@ -25,18 +25,16 @@ The assets in this game can be divided into images and sounds.
 For the images part:
 * sonarBackground.img
 * targetX.img
-a) sonarBackground.img
-b) targetX.img
-c) carrier.img
-d) battleship.img
-e) destroyer.img
-f) submarine.img
-g) patrolBoat.img
+* carrier.img
+* battleship.img
+* destroyer.img
+* submarine.img
+* patrolBoat.img
 
 For the sound part:
-a) backgroundMusic.mp3
-b) waterSplash.mp3
-c) hitShip.mp3
-d) shipDestroyed.mp3
-e) lost.mp3
-f) victory.mp3
+* backgroundMusic.mp3
+* waterSplash.mp3
+* hitShip.mp3
+* shipDestroyed.mp3
+* lost.mp3
+* victory.mp3
