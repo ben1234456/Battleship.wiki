@@ -21,5 +21,20 @@ player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
 
 6. **Assets:** (IVAN)
-List what assets are needed. This includes images and sounds. There is no need
-for actual images, just a clear list of what is needed.
+The assets in this game can be divided into images and sounds.
+For the images part:
+a) sonarBackground.img
+b) targetX.img
+c) carrier.img
+d) battleship.img
+e) destroyer.img
+f) submarine.img
+g) patrolBoat.img
+
+For the sound part:
+a) backgroundMusic.mp3
+b) waterSplash.mp3
+c) hitShip.mp3
+d) shipDestroyed.mp3
+e) lost.mp3
+f) victory.mp3
