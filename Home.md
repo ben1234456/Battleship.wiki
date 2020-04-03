@@ -1,4 +1,4 @@
-** Battleship**
+**Battleship**
 
 ![battleship](https://i.ytimg.com/vi/A0NUCiDBczE/hqdefault.jpg)
 
