@@ -23,7 +23,9 @@ Team Member:
 
 ### 3. **Game screens and flow.**
 
-![](https://drive.google.com/uc?export=view&id=1KRA8-YZIR_HROtSIbOLoVN_Sj-qRbU_8)Above are the game screens flows which shows how will the game be presented and what event will triggered which interaction with the player.
+![](https://drive.google.com/uc?export=view&id=1KRA8-YZIR_HROtSIbOLoVN_Sj-qRbU_8)
+
+Above are the game screens flows which shows how will the game be presented and what event will triggered which interaction with the player.
 
 
 ### 4. **User Interface**
