@@ -6,8 +6,9 @@
 
 Title: Battleship
 
-Team Mem:
+Team Member:
 
+Ben Jong Sii Lumg
 Philip Tiong Kwong Wei
 
 2. **Overview of the gameplay.** 
